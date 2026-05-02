@@ -1,0 +1,16 @@
+data/*.db
+__pycache__/
+*.py[cod]
+.env
+.env.local
+*.key
+*.pem
+!CAs/*.pem
+.conda/
+environment.local.yml
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store

@@ -1,0 +1,7 @@
+{
+  "targets": [
+    {"domain": "tesla.com", "note": "Large enterprise, good CT/FDNS/JARM results"},
+    {"domain": "github.com", "note": "Strong favicon + JARM fingerprint"},
+    {"domain": "fortinet.com", "note": "Network device vendor, good port scan results"}
+  ]
+}
